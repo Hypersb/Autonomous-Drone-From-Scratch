@@ -187,3 +187,5 @@ class FlightVisualizer:
             f"Att: ({rpy[0]:5.2f}, {rpy[1]:5.2f}, {rpy[2]:5.2f}) rad | "
             f"Thrust: {drone.thrust:.2f}"
         )
+
+# Visualization supports export to video via matplotlib animation
