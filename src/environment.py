@@ -47,3 +47,5 @@ class Environment:
             if obstacle.collides(position, agent_radius=radius):
                 return True
         return False
+
+# Environment collision detection uses AABB for fast computation
