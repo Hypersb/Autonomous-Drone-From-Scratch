@@ -334,3 +334,7 @@ All components are modular and can be extended or replaced as needed for researc
 - Advanced path planning algorithms
 ## Contributing
 Contributions welcome! See CONTRIBUTING.md for guidelines
+## Advanced Features
+- PID controller state reset between missions
+- Mission hold times for ISR applications
+- Telemetry streaming API
