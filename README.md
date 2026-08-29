@@ -319,3 +319,9 @@ This is a complete from-scratch implementation of:
 - Real-time simulation and visualization
 
 All components are modular and can be extended or replaced as needed for research or education.
+
+
+## Extended Features
+- Real-time control switching
+- Obstacle avoidance ready
+- Extensible architecture
