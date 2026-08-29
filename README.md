@@ -328,3 +328,7 @@ All components are modular and can be extended or replaced as needed for researc
 ## Performance
 - Simulates 1000x faster than real-time
 - 30 minutes of flight = 1.8 seconds simulation
+## Future Work
+- Gazebo physics engine integration
+- Real drone hardware support
+- Advanced path planning algorithms
