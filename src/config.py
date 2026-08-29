@@ -19,3 +19,6 @@ class DronePhysicsConfig:
     drag_coefficient: float = DRAG_COEFFICIENT
     control_rate: float = CONTROL_RATE
     dt: float = SIMULATION_DT
+
+# Configuration profiles for different drone types and environments
+CONFIG_PROFILES = {'aggressive': {}, 'conservative': {}}
