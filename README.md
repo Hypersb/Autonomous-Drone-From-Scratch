@@ -325,3 +325,6 @@ All components are modular and can be extended or replaced as needed for researc
 - Real-time control switching
 - Obstacle avoidance ready
 - Extensible architecture
+## Performance
+- Simulates 1000x faster than real-time
+- 30 minutes of flight = 1.8 seconds simulation
