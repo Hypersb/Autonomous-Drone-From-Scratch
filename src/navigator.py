@@ -141,3 +141,4 @@ class WaypointMission:
         self.is_complete = False
 
 # Navigation module: Converts position errors to attitude commands
+# Navigator ready for extension with obstacle avoidance algorithms
