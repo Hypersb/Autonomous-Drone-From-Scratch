@@ -338,3 +338,5 @@ Contributions welcome! See CONTRIBUTING.md for guidelines
 - PID controller state reset between missions
 - Mission hold times for ISR applications
 - Telemetry streaming API
+## API Reference
+Complete API documentation available at docs/api.md
