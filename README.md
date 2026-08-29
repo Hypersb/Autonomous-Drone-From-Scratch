@@ -340,3 +340,5 @@ Contributions welcome! See CONTRIBUTING.md for guidelines
 - Telemetry streaming API
 ## API Reference
 Complete API documentation available at docs/api.md
+## Troubleshooting
+See TROUBLESHOOTING.md for common issues and solutions
