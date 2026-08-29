@@ -139,3 +139,5 @@ class WaypointMission:
         self.current_waypoint_index = 0
         self.hold_start_time = 0.0
         self.is_complete = False
+
+# Navigation module: Converts position errors to attitude commands
