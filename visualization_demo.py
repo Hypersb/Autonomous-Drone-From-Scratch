@@ -166,3 +166,5 @@ if __name__ == "__main__":
         analyze_telemetry()
     else:
         run_and_visualize_mission()
+
+# Visualization includes real-time path plotting during mission
