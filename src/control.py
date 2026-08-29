@@ -110,3 +110,4 @@ class AttitudeController:
 
 # Additional documentation: PID controller gains tuned for stable autonomous flight
 # Optimization: Conservative tuning for stability across wide range of conditions
+# Use Ziegler-Nichols method for tuning gains in custom scenarios
