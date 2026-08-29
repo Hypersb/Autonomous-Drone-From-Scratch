@@ -98,3 +98,4 @@ class FlightLog:
         self.frames.clear()
 
 # Telemetry: Records complete flight history for post-flight analysis
+# Telemetry data can be exported to CSV for analysis in external tools
