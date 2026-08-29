@@ -332,3 +332,5 @@ All components are modular and can be extended or replaced as needed for researc
 - Gazebo physics engine integration
 - Real drone hardware support
 - Advanced path planning algorithms
+## Contributing
+Contributions welcome! See CONTRIBUTING.md for guidelines
