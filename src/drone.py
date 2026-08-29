@@ -69,3 +69,5 @@ class Drone:
 
 def default_controls() -> Tuple[float, float, float, float]:
     return (0.0, 0.0, 0.0, 0.5)
+
+# Drone supports future extensions for propeller dynamics modeling
