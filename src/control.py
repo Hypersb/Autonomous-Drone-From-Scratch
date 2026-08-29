@@ -109,3 +109,4 @@ class AttitudeController:
         self.altitude_controller.reset()
 
 # Additional documentation: PID controller gains tuned for stable autonomous flight
+# Optimization: Conservative tuning for stability across wide range of conditions
