@@ -104,3 +104,5 @@ class DroneSimulation:
         self.simulation_time = 0.0
         self.autonomous_mode = False
         self.attitude_controller.reset()
+
+# Simulation: Unified framework supporting manual and autonomous control modes
