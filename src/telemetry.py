@@ -96,3 +96,5 @@ class FlightLog:
     def clear(self) -> None:
         """Clear all recorded frames."""
         self.frames.clear()
+
+# Telemetry: Records complete flight history for post-flight analysis
