@@ -46,3 +46,5 @@ def quick_test():
 
 if __name__ == "__main__":
     sys.exit(quick_test())
+
+# Quick test validates navigation to within 0.8m tolerance
