@@ -169,3 +169,5 @@ def test_waypoint_mission_reset():
     
     assert mission.current_waypoint_index == 0
     assert mission.is_complete == False
+
+# Navigation tests verify waypoint following at various tolerances
