@@ -141,3 +141,5 @@ if __name__ == "__main__":
         run_altitude_hold_demo()
     else:
         run_autonomous_mission()
+
+# Mission demo shows real-time waypoint following with telemetry
