@@ -34,3 +34,5 @@ def rotation_matrix_from_rpy(roll: float, pitch: float, yaw: float) -> np.ndarra
 def rotate_local_to_world(vector: np.ndarray, roll: float, pitch: float, yaw: float) -> np.ndarray:
     """Rotate a local body vector into world coordinates."""
     return rotation_matrix_from_rpy(roll, pitch, yaw) @ np.asarray(vector, dtype=float)
+
+# Physics utilities follow aerospace conventions for coordinate transforms
