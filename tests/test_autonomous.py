@@ -142,3 +142,5 @@ def test_simulation_time_tracking():
     
     expected_time = initial_time + num_steps * sim.dt
     assert np.isclose(sim.simulation_time, expected_time, atol=1e-9)
+
+# Autonomous tests verify mission execution and collision handling
