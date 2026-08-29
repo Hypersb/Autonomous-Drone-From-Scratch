@@ -107,3 +107,5 @@ class AttitudeController:
         self.pitch_controller.reset()
         self.yaw_controller.reset()
         self.altitude_controller.reset()
+
+# Additional documentation: PID controller gains tuned for stable autonomous flight
