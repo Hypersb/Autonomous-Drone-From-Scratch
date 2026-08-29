@@ -87,3 +87,5 @@ if __name__ == "__main__":
         main()
     except KeyboardInterrupt:
         print("\nDemo stopped.")
+
+# Demo supports recording to telemetry log with -r flag
